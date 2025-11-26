@@ -1,0 +1,84 @@
+2025-11-15 00:44:24,294 DEBUG o.t.TestNG [main] suiteXmlPath: "C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml"
+2025-11-15 00:44:24,552 INFO o.t.i.Utils [main] [TestNG] Running:
+  C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml
+
+2025-11-15 00:44:27,474 INFO t.TC01_AccRegistrationTest [main] ***********Starting TC001_AccountRegistrationTest   *************
+2025-11-15 00:44:27,504 INFO t.TC01_AccRegistrationTest [main] ***********Clicking on Myaaccount button   *************
+2025-11-15 00:44:27,647 INFO t.TC01_AccRegistrationTest [main] ***********Click on Register*************
+2025-11-15 00:44:28,117 INFO t.TC01_AccRegistrationTest [main] ***********Filling the Details*************
+2025-11-15 00:44:29,016 INFO t.TC01_AccRegistrationTest [main] ***********Click on Suscribe btn*************
+2025-11-15 00:44:29,103 INFO t.TC01_AccRegistrationTest [main] ***********Click on agree btn*************
+2025-11-15 00:44:29,223 INFO t.TC01_AccRegistrationTest [main] ***********Click on continue btn*************
+2025-11-15 00:44:30,108 INFO t.TC01_AccRegistrationTest [main] ***********Checking the Validation*************
+2025-11-15 00:44:30,181 INFO t.TC01_AccRegistrationTest [main] ***********Test Case 001 Completed*************
+2025-11-15 00:44:32,047 INFO t.TC02_LoginTest [main] ************Starting TC002***********
+2025-11-15 00:44:32,522 INFO t.TC02_LoginTest [main] ************Enter login page Details***********
+2025-11-15 00:44:32,822 INFO t.TC02_LoginTest [main] ************Details successfully entered***********
+2025-11-15 00:44:33,842 INFO t.TC02_LoginTest [main] ************Login successfully Verified***********
+2025-11-15 15:08:46,836 DEBUG o.t.TestNG [main] suiteXmlPath: "C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml"
+2025-11-15 15:08:47,275 INFO o.t.i.Utils [main] [TestNG] Running:
+  C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml
+
+2025-11-15 15:08:51,153 INFO t.TC01_AccRegistrationTest [main] Launching Chrome Browser
+2025-11-15 15:08:52,657 INFO t.TC01_AccRegistrationTest [main] ***********Starting TC001_AccountRegistrationTest   *************
+2025-11-15 15:08:52,741 INFO t.TC01_AccRegistrationTest [main] ***********Clicking on Myaaccount button   *************
+2025-11-15 15:08:52,875 INFO t.TC01_AccRegistrationTest [main] ***********Click on Register*************
+2025-11-15 15:08:53,315 INFO t.TC01_AccRegistrationTest [main] ***********Filling the Details*************
+2025-11-15 15:08:54,028 INFO t.TC01_AccRegistrationTest [main] ***********Click on Suscribe btn*************
+2025-11-15 15:08:54,140 INFO t.TC01_AccRegistrationTest [main] ***********Click on agree btn*************
+2025-11-15 15:08:54,219 INFO t.TC01_AccRegistrationTest [main] ***********Click on continue btn*************
+2025-11-15 15:08:55,182 INFO t.TC01_AccRegistrationTest [main] ***********Checking the Validation*************
+2025-11-15 15:08:55,236 INFO t.TC01_AccRegistrationTest [main] ***********Test Case 001 Completed*************
+2025-11-15 15:08:56,440 INFO t.TC02_LoginTest [main] Launching Chrome Browser
+2025-11-15 15:08:58,022 INFO t.TC02_LoginTest [main] ************Starting TC002***********
+2025-11-15 15:08:58,447 INFO t.TC02_LoginTest [main] ************Enter login page Details***********
+2025-11-15 15:08:59,610 INFO t.TC02_LoginTest [main] ************Details successfully entered***********
+2025-11-15 15:08:59,662 INFO t.TC02_LoginTest [main] ************Login successfully Verified***********
+2025-11-15 15:13:43,184 DEBUG o.t.TestNG [main] suiteXmlPath: "C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml"
+2025-11-15 15:13:46,080 INFO t.TC01_AccRegistrationTest [main] Launching Chrome Browser
+2025-11-15 15:13:47,192 INFO t.TC01_AccRegistrationTest [main] ***********Starting TC001_AccountRegistrationTest   *************
+2025-11-15 15:13:47,252 INFO t.TC01_AccRegistrationTest [main] ***********Clicking on Myaaccount button   *************
+2025-11-15 15:13:47,419 INFO t.TC01_AccRegistrationTest [main] ***********Click on Register*************
+2025-11-15 15:13:47,841 INFO t.TC01_AccRegistrationTest [main] ***********Filling the Details*************
+2025-11-15 15:13:48,925 INFO t.TC01_AccRegistrationTest [main] ***********Click on Suscribe btn*************
+2025-11-15 15:13:49,061 INFO t.TC01_AccRegistrationTest [main] ***********Click on agree btn*************
+2025-11-15 15:13:49,217 INFO t.TC01_AccRegistrationTest [main] ***********Click on continue btn*************
+2025-11-15 15:13:50,166 INFO t.TC01_AccRegistrationTest [main] ***********Checking the Validation*************
+2025-11-15 15:13:50,232 INFO t.TC01_AccRegistrationTest [main] ***********Test Case 001 Completed*************
+2025-11-15 15:13:51,446 INFO t.TC02_LoginTest [main] Launching Chrome Browser
+2025-11-15 15:13:52,872 INFO t.TC02_LoginTest [main] ************Starting TC002***********
+2025-11-15 15:13:53,363 INFO t.TC02_LoginTest [main] ************Enter login page Details***********
+2025-11-15 15:13:53,657 INFO t.TC02_LoginTest [main] ************Details successfully entered***********
+2025-11-15 15:13:54,525 INFO t.TC02_LoginTest [main] ************Login successfully Verified***********
+2025-11-15 15:48:19,725 DEBUG o.t.TestNG [main] suiteXmlPath: "C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml"
+2025-11-15 15:48:22,379 INFO t.TC01_AccRegistrationTest [main] Launching Chrome Browser
+2025-11-15 15:48:24,545 INFO t.TC01_AccRegistrationTest [main] ***********Starting TC001_AccountRegistrationTest   *************
+2025-11-15 15:48:24,622 INFO t.TC01_AccRegistrationTest [main] ***********Clicking on Myaaccount button   *************
+2025-11-15 15:48:24,777 INFO t.TC01_AccRegistrationTest [main] ***********Click on Register*************
+2025-11-15 15:48:25,264 INFO t.TC01_AccRegistrationTest [main] ***********Filling the Details*************
+2025-11-15 15:48:26,421 INFO t.TC01_AccRegistrationTest [main] ***********Click on Suscribe btn*************
+2025-11-15 15:48:26,536 INFO t.TC01_AccRegistrationTest [main] ***********Click on agree btn*************
+2025-11-15 15:48:26,640 INFO t.TC01_AccRegistrationTest [main] ***********Click on continue btn*************
+2025-11-15 15:48:27,926 INFO t.TC01_AccRegistrationTest [main] ***********Checking the Validation*************
+2025-11-15 15:48:28,003 INFO t.TC01_AccRegistrationTest [main] ***********Test Case 001 Completed*************
+2025-11-15 15:48:29,332 INFO t.TC02_LoginTest [main] Launching Chrome Browser
+2025-11-15 15:48:31,046 INFO t.TC02_LoginTest [main] ************Starting TC002***********
+2025-11-15 15:48:31,547 INFO t.TC02_LoginTest [main] ************Enter login page Details***********
+2025-11-15 15:48:31,861 INFO t.TC02_LoginTest [main] ************Details successfully entered***********
+2025-11-15 15:48:32,746 INFO t.TC02_LoginTest [main] ************Login successfully Verified***********
+2025-11-15 16:05:41,292 DEBUG o.t.TestNG [main] suiteXmlPath: "C:\Users\Ankit\eclipse-workspace\OpenKart_Project\master.xml"
+2025-11-15 16:05:43,715 INFO t.TC01_AccRegistrationTest [main] Launching Chrome Browser
+2025-11-15 16:05:45,175 INFO t.TC01_AccRegistrationTest [main] ***********Starting TC001_AccountRegistrationTest   *************
+2025-11-15 16:05:45,231 INFO t.TC01_AccRegistrationTest [main] ***********Clicking on Myaaccount button   *************
+2025-11-15 16:05:45,384 INFO t.TC01_AccRegistrationTest [main] ***********Click on Register*************
+2025-11-15 16:05:45,805 INFO t.TC01_AccRegistrationTest [main] ***********Filling the Details*************
+2025-11-15 16:05:46,607 INFO t.TC01_AccRegistrationTest [main] ***********Click on Suscribe btn*************
+2025-11-15 16:05:46,700 INFO t.TC01_AccRegistrationTest [main] ***********Click on agree btn*************
+2025-11-15 16:05:46,797 INFO t.TC01_AccRegistrationTest [main] ***********Click on continue btn*************
+2025-11-15 16:05:47,773 INFO t.TC01_AccRegistrationTest [main] ***********Checking the Validation*************
+2025-11-15 16:05:47,823 INFO t.TC01_AccRegistrationTest [main] ***********Test Case 001 Completed*************
+2025-11-15 16:05:49,050 INFO t.TC02_LoginTest [main] Launching Chrome Browser
+2025-11-15 16:05:50,762 INFO t.TC02_LoginTest [main] ************Starting TC002***********
+2025-11-15 16:05:51,222 INFO t.TC02_LoginTest [main] ************Enter login page Details***********
+2025-11-15 16:05:52,346 INFO t.TC02_LoginTest [main] ************Details successfully entered***********
+2025-11-15 16:05:52,411 INFO t.TC02_LoginTest [main] ************Login successfully Verified***********
